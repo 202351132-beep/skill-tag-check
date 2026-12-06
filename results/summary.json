@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "jds": 50,
+    "tags": 200,
+    "correct_exact": 154,
+    "correct_alias": 18,
+    "wrong": 28,
+    "gold_req": 177,
+    "gold_nice": 50,
+    "missed_req": 25,
+    "missed_nice": 30,
+    "jds_all_right": 2,
+    "jds_with_wrong": 25,
+    "jds_with_missed_req": 20
+  },
+  "precision_lenient": 0.86,
+  "precision_strict_exact_name": 0.77,
+  "wrong_rate": 0.14,
+  "miss_rate_required": 0.1412,
+  "miss_rate_nice": 0.6,
+  "miss_rate_all": 0.2423,
+  "wrong_by_type": {
+    "soft skill (off list)": 16,
+    "on list, not in JD": 12
+  },
+  "wrong_tags": {
+    "Leadership": 7,
+    "SAP": 4,
+    "Teamwork": 3,
+    "Kubernetes": 3,
+    "Problem Solving": 3,
+    "Blockchain": 3,
+    "Machine Learning": 2,
+    "Communication": 2,
+    "Time Management": 1
+  },
+  "noncanonical_tags": {
+    "Excel": 5,
+    "Node": 4,
+    "Financial Modeling": 4,
+    "JS": 1,
+    "API": 1,
+    "Postgres": 1,
+    "Social Media": 1,
+    "ML": 1
+  },
+  "extraction_problems": [],
+  "strict_missed_required": 43,
+  "strict_miss_rate_required": 0.2429,
+  "missed_required_by_phrase": {
+    "We need someone who knows": {
+      "missed": 4,
+      "required": 47,
+      "jds": 14,
+      "rate": 0.085
+    },
+    "You will use": {
+      "missed": 13,
+      "required": 69,
+      "jds": 19,
+      "rate": 0.188
+    },
+    "You must be comfortable with": {
+      "missed": 5,
+      "required": 28,
+      "jds": 7,
+      "rate": 0.179
+    },
+    "Required:": {
+      "missed": 3,
+      "required": 33,
+      "jds": 10,
+      "rate": 0.091
+    }
+  },
+  "nice_tagged_but_required_dropped": [
+    "JD009",
+    "JD022",
+    "JD028",
+    "JD029",
+    "JD043",
+    "JD044",
+    "JD046",
+    "JD049"
+  ],
+  "fix_simulation": {
+    "dropped": 28,
+    "dropped_but_correct": 0,
+    "kept": 172,
+    "kept_correct": 172,
+    "missed_req": 25,
+    "precision_after": 1.0
+  }
+}
